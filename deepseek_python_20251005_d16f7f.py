@@ -1,0 +1,2 @@
+demonstrator = UkachiLawDemonstrator()
+demonstrator.demonstrate_turbulence_breakthrough()
